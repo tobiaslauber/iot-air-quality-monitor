@@ -94,7 +94,7 @@ MY_IDB_REPO/
 │
 ├── lib/ # CircuitPython-Bibliotheken (z. B. für Sensoren, Netzwerk)
 ├── raspberrypi_proof_of_setup/ # zeigt ich konnte auch raspberry verwenden
-├── videos # Ordner Mit den Videos zum Projekt
+├── videos # Ordner Mit den Videos zum Projekt. Leider nicht auf GitHub, aufgrund des 100 MB Limit
 ├── code.py # Hauptprogramm für Feather mit Sensorlogik & Upload
 ├── data_analysis.ipynb # Jupyter Notebook zur Analyse der Sensordaten
 ├── idb_data.csv # CSV-Datei mit exportierten Messwerten von ThingSpeak
