@@ -1,4 +1,8 @@
 # IoT Data Collection
+🇬🇧 This project measures and analyzes indoor air quality using multiple sensors.
+
+🇩🇪 Dieses Projekt misst und analysiert die Luftqualität in meinem Zimmer mithilfe verschiedener Sensoren.
+
 ## Luftqualitätsanalyse
 ### Autor: Tobias Lauber
 ---
@@ -88,12 +92,14 @@ Für die Umsetzung verwende ich CircuitPython und den Mu-Editor.
 ```
 MY_IDB_REPO/
 │
+├── lib/ # CircuitPython-Bibliotheken (z. B. für Sensoren, Netzwerk)
+├── raspberrypi_proof_of_setup/ # zeigt ich konnte auch raspberry verwenden
+├── videos # Ordner Mit den Videos zum Projekt
 ├── code.py # Hauptprogramm für Feather mit Sensorlogik & Upload
 ├── data_analysis.ipynb # Jupyter Notebook zur Analyse der Sensordaten
 ├── idb_data.csv # CSV-Datei mit exportierten Messwerten von ThingSpeak
 ├── README.md # Projektdokumentation
-├── tm1637lib.py # Bibliothek für das 4-Digit Display (TM1637)
-└── lib/ # CircuitPython-Bibliotheken (z. B. für Sensoren, Netzwerk)
+└── tm1637lib.py # Bibliothek für das 4-Digit Display (TM1637)
 ```
 
 # Fazit

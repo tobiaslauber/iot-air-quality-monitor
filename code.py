@@ -17,8 +17,8 @@ from adafruit_esp32spi import adafruit_esp32spi
 import adafruit_connection_manager
 
 # Wi-Fi credentials
-ssid = "svg-77375"
-password = "Hotelgast"
+ssid = "" # enter your Wi-Fi SSID here
+password = "" # enter your Wi-Fi password here
 
 # ThingSpeak HTTP API setup
 write_api_key = "S4X9GFX0AWLVWRJE"
